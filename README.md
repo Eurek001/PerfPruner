@@ -1,11 +1,14 @@
 # PerfPruner
 
-**Beyond Attention and Similarity: Performance-Grounded Visual Token Pruning**  
+**Beyond Attention and Similarity: Performance-Grounded Visual Token Pruning**
+
 ICLR 2027 · [OpenReview](https://openreview.net/forum?id=ZKdBab2WX6) · [Paper (PDF)](https://openreview.net/pdf?id=ZKdBab2WX6)
 
 Shishen Gu, Ruobei Zhang, Boen Wang, Jiequan Cui, Qingshan Xu, Beier Zhu, and Richang Hong
 
-**Code status** — This is the official repository for PerfPruner. The implementation has not yet been released.
+**[Open the PerfPruner project →](https://github.com/Eurek001/Efficient-and-Robust-Visual-Token-Compression-for-MLLMs/tree/main/PerfPruner)**
+
+PerfPruner now lives alongside OOD-VTP in [Efficient and Robust Visual Token Compression for MLLMs](https://github.com/Eurek001/Efficient-and-Robust-Visual-Token-Compression-for-MLLMs). The PerfPruner directory has its own experiment notes and release status. The implementation is pending release.
 
 ## How PerfPruner works
 
